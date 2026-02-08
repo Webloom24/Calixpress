@@ -1,0 +1,168 @@
+<!-- 
+========================================
+CALIXPRESS - COPY OPTIMIZADO PARA SEO + CONVERSIÓN
+Cambios principales para aumentar CTR y confianza
+======================================== 
+-->
+
+<!-- ======= H1 (CLARA, CON KEYWORDS) ======= -->
+ANTES: "CALIXPRESS"
+AHORA: "Grúa para motos y transporte de mascotas en Bucaramanga | Servicio 24/7"
+  
+<!-- ======= TAGLINE ======= -->
+ANTES: "Tu solución de transporte en Bucaramanga. Rápido, seguro y confiable. Disponible 24/7"
+AHORA: "Grúa inmediata para motos • Transporte seguro de mascotas • Acarreos profesionales. 
+        Respuesta en menos de 2 minutos, disponible las 24 horas."
+
+<!-- ======= META DESCRIPTION ======= -->
+ANTES: "Servicios de grúa para motos, transporte de mascotas y acarreos en Bucaramanga..."
+AHORA: "Grúa 24/7 para motos en Bucaramanga - Transporte seguro de mascotas con aire acondicionado. 
+        Acarreos y mudanzas profesionales. Llamar o WhatsApp ahora."
+
+<!-- ======= TÍTULO DE PÁGINA ======= -->
+ANTES: "CALIXPRESS - Transporte y Logística en Bucaramanga"
+AHORA: "Grúa para motos y transporte de mascotas en Bucaramanga | Calixpress 24/7"
+
+<!-- ======= ESTADÍSTICAS (CONTEXTO + AÑOS) ======= -->
+ANTES: 
+  - "5.000 Servicios Realizados"
+  - "2.500 Clientes Satisfechos"
+  - "4.9 Calificación Promedio"
+  - "24/7 Disponibilidad"
+
+AHORA:
+  - "5.000+ Servicios en 2024"
+  - "2.500+ Familias confían en nosotros"
+  - "4.9★ (50+ reseñas verificadas en Google)"
+  - "Respuesta en menos de 2 minutos"
+
+<!-- ======= SECCIÓN "POR QUÉ ELEGIR CALIXPRESS" (NUEVA) ======= -->
+AGREGAR ANTES DE SERVICIOS:
+  ✅ Operamos 24/7 — Moto varada a las 3am? Aquí estamos
+  ✅ Respuesta en menos de 2 minutos
+  ✅ Personal con +10 años de experiencia
+  ✅ 100% Asegurado contra accidentes
+  ✅ Garantía: Si no llegamos en 15 min, 10% descuento
+  ✅ Cobertura: Bucaramanga, Floridablanca, Girón, Piedecuesta y más
+
+<!-- ======= TARJETA 1: GRÚA PARA MOTOS ======= -->
+ANTES: "Servicio especializado de grúa 24/7. Tu moto en las mejores manos."
+AHORA: "🏍️ Moto varada? Llegamos en 15 minutos o menos
+        Grúa especializada • Personal capacitado • Equipo de última tecnología"
+
+Features:
+  ✅ Respuesta inmediata (menos de 2 minutos)
+  ✅ Cobertura metropolitana
+  ✅ Vehículos con GPS en tiempo real
+  ✅ Asegurado a todo riesgo
+
+CTA: "Llamar grúa ahora" (botón rojo/urgencia)
+
+<!-- ======= TARJETA 2: TRANSPORTE DE MASCOTAS (ESTRELLA) ======= -->
+ANTES: "Porque tu mascota es familia. Transporte seguro local y nacional."
+AHORA: "🐕 Tu mascota es familia. Viaja con aire acondicionado 
+        Transporte seguro • Supervisión permanente • Seguimiento en vivo"
+
+Copy adicional (ÚNICO):
+"Porque sabemos lo importante que es tu mascota, contamos con:
+- Jaula acolchada y desinfectada
+- Aire acondicionado regulado
+- Ventilación controlada
+- Monitoreo GPS todo el viaje
+- Conductores entrenados en manejo de animales"
+
+Features:
+  ✅ Vehículos especializados con aire acondicionado
+  ✅ Jaulas acolchadas y desinfectadas
+  ✅ Opción de acompañamiento 
+  ✅ Seguimiento en tiempo real (WhatsApp)
+
+CTA: "Transportar mi mascota" (botón verde, esperanza/confianza)
+
+Testimonio destacado (insertar AQUÍ, no abajo):
+  🐕 "Llevé a Firulais desde Bucaramanga hasta Cali en 6 horas. 
+      Llegó super cómodo y feliz. Excelente servicio."
+      - Rosa García, sobre transporte de Mascotas
+
+<!-- ======= TARJETA 3: ACARREOS Y MUDANZAS ======= -->
+ANTES: "Mudanzas, transporte de muebles y más. Profesionales a tu servicio."
+AHORA: "📦 Mudanzas y acarreos con profesionales
+        Desde cajas hasta mudanzas completas • Manejo de objetos frágiles"
+
+Features:
+  ✅ Ayudantes disponibles (1-2 personas)
+  ✅ Vehículos limpios y forrados
+  ✅ Presupuesto sin cargo
+  ✅ Atención al detalle garantizada
+
+CTA: "Presupuestar acarreo" (botón naranja)
+
+<!-- ======= NUEVA SECCIÓN: LLAMADA A ACCIÓN CENTRAL ======= -->
+INSERTAR ANTES DE TESTIMONIOS:
+Título: "¿Necesitas ayuda AHORA?"
+Subtítulo: "Contacta directamente - Respuesta garantizada en 2 minutos"
+
+[Botón GRANDE WhatsApp] Hablar por WhatsApp (verde)
+[Botón GRANDE Llamar]    Llamar ahora (azul)
+
+Texto pequeño: "Disponible 24/7 • Sin cargos ocultos • Profesionales certificados"
+
+<!-- ======= TESTIMONIOS (CAMBIOS) ======= -->
+PROBLEMA ACTUAL: Todos son de grúa, ninguno de mascotas
+SOLUCIÓN:
+  1. Testimonial 1: Carlos (Grúa) - MANTENER
+  2. Testimonial 2: Rosa (MASCOTAS) - CAMBIAR (insertar foto de la mascota también)
+  3. Testimonial 3: Jorge (Grúa) - MANTENER O CAMBIAR POR MUDANZA
+
+Cada testimonio debe tener:
+  ⭐⭐⭐⭐⭐ (5 estrellas)
+  Foto real de la persona
+  Texto específico (con detalles, no genérico)
+  Nombre + Tipo de servicio
+
+<!-- ======= FOOTER (ACTUALIZAR) ======= -->
+ANTES: Link pequeño en footer
+AHORA: CTAs prominentes en footer:
+  ☎️ [BUTTON GRANDE] +57 311 885 9900 — Llamar Ahora
+  💬 [BUTTON GRANDE] Hablar por WhatsApp
+  
+  📍 Cobertura: Bucaramanga, Floridablanca, Girón, Piedecuesta y más
+  🕐 Disponible: 24 horas, todos los días
+  © 2025 Calixpress | Propietario: Nelson Serrano
+
+<!-- ======= MODAL (CAMBIO CRÍTICO) ======= -->
+ANTES: Formulario de 3 pasos obligatorio
+AHORA: OPCIÓN 1 - CTA DIRECTO (RECOMENDADO):
+  "Presiona el botón de abajo para contactarnos por WhatsApp
+   vs
+   [BOTÓN WhatsApp gigante]
+   [Botón Llamar]"
+
+O OPCIÓN 2 - Formulario simplificado:
+  Si insistes en formulario, hazlo de 2 pasos:
+  Paso 1: Teléfono + Tipo de servicio
+  Paso 2: Detalles rápidos
+  (Sin ubicaciones complejas - eso se pregunta por chat)
+
+<!-- ======= KEYWORDS PARA SEO (DISTRIBUIR EN COPY) ======= -->
+PRIMARIAS:
+  - Grúa para motos Bucaramanga
+  - Transporte de mascotas Bucaramanga
+  - Acarreos Bucaramanga
+  - Grúa 24 horas Bucaramanga
+  
+SECUNDARIAS:
+  - Grúa motos Floridablanca
+  - Transporte mascotas Santander
+  - Mudanza Bucaramanga
+  - Servicio urgente transporte
+
+UBICAR EN:
+  H1, H2, H3, descripción meta, primeros 100 palabras, tarjetas, footer, URLs
+
+<!-- ======= GARANTÍAS (AGREGAR EN TARJETAS O SECCIÓN NUEVA) ======= -->
+✅ Respuesta garantizada en menos de 2 minutos
+✅ Si no llegamos en 15 minutos, 10% descuento
+✅ 100% Asegurado contra robos y daños
+✅ Personal capacitado y verificado
+✅ Disponible en emergencias 24/7

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webloom24.github.io/Calixpress/sitemap.xml
+
+# Bloquear carpetas innecesarias
+Disallow: /node_modules/
+Disallow: /assets/css/
+Disallow: /assets/js/
